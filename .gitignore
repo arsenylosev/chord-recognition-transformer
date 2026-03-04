@@ -61,12 +61,7 @@ results/
 
 # Large files
 dataset.zip
-data/data.json
 __MACOSX/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
-main.py
-requirements.txt
-solution.ipynb
-uv.lock
